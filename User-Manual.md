@@ -9,5 +9,12 @@ Create the 1st Student User Account:
 ![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%209.13.30%20PM.png)
 3. Please click the “Create” button after all the needed information is entered. Then you will be redirected to the Edit Profile Page. Please enter your major, year, currently classes that you are taking as a student. After entering all the needed information. Please click the "Saved Changes" Button.
 ![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%209.16.33%20PM.png)
+4. You will be redirected to your personal profile page. 
+![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%209.18.50%20PM.png)
+5. You can click the "Edit Profile" Button to edit your personal information again. After clicking "Edit Profile", you will be redirect to the Edit Profile Page to edit any information you want (ex. Adding extra classes). Please click "Save Changes" after you update your information. The changes are reflected on the new profile page. 
+![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%209.21.38%20PM.png)
+https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%209.21.46%20PM.png
+6. You can edit your schedule by clicking the "Edit Button" in the Schedule Box.
+
 
 

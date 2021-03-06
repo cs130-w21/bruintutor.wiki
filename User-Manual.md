@@ -124,9 +124,19 @@ Reminder: For Demonstration purpose, please create two students and two tutor ac
 2. As Tutor 1 user, you can retrieve your past conversation with your Accepted Student 1 by click the "Chat" button on the top right corner. 
 ![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%2011.03.34%20PM.png)
 
-
-
 **As Student 2 user, send another request to Tutor 2**
+1. For demonstration purpose: Since Student 2 is rejected by Tutor 1. Student 2 try to send a tutor request to Tutor 2.
+2. Please log into student 2 account to proceed.
+![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%2011.10.25%20PM.png)
+3. Please click the top right header "BruinTutors" to proceed to the Search Page to search for Tutor 2. 
+![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%2011.10.31%20PM.png)
+![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%2011.10.44%20PM.png)
+4. Please click Tutor 2 profile and leave a message in the chat box.
+![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%2011.11.05%20PM.png)
+5. Please log out from Student 2 Account. 
+
+**As Tutor 2 user, accept Student 2 request and message back**
+1. 
 
 
 

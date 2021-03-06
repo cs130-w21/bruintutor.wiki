@@ -13,7 +13,7 @@ Create the 1st Student User Account:
 ![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%209.18.50%20PM.png)
 5. You can click the "Edit Profile" Button to edit your personal information again. After clicking "Edit Profile", you will be redirect to the Edit Profile Page to edit any information you want (ex. Adding extra classes). Please click "Save Changes" after you update your information. The changes are reflected on the new profile page. 
 ![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%209.21.38%20PM.png)
-https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%209.21.46%20PM.png
+![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%209.21.46%20PM.png)
 6. You can edit your schedule by clicking the "Edit Button" in the Schedule Box.
 
 

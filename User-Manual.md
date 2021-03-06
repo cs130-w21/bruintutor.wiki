@@ -34,6 +34,8 @@ Forgot Password and Recovery of 1st Student User Account:
 ![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%209.37.55%20PM.png)
 4. Please open your email and paste the link into the browser to see the reset password page. Please enter your new password twice and click the change button. 
 ![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%209.38.32%20PM.png)
+5. Please log into the Tutor 1 account with your new password. After success login, you will see all your previously visited tutor 1 profile page as follows. Please click the logout button to proceed to the next step. 
+
 
 
 

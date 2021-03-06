@@ -121,7 +121,7 @@ Reminder: For Demonstration purpose, please create two students and two tutor ac
 **As Tutor 1 user, check for further message sent from students**
 1. Please log back into Tutor 1 account to check for more messages sent from Student 1 or Student 2 from the notification tab.
 ![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%2011.01.28%20PM.png)
-2. As Tutor 1 user, you can retrieve your past conversation with your Accepted Student 1 by click the "Chat" button on the right corner. 
+2. As Tutor 1 user, you can retrieve your past conversation with your Accepted Student 1 by click the "Chat" button on the top right corner. 
 ![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%2011.03.34%20PM.png)
 
 

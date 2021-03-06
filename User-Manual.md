@@ -50,7 +50,12 @@ Reminder: For Demonstration purpose, please create two students and two tutor ac
 
 **Create the 2nd Student and Tutor Account:**
 1. Please follow the "Create 1st Student Account" steps to create a 2nd student account for later demonstration purpose.
+![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%2010.01.28%20PM.png)
+![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%2010.01.50%20PM.png)
 2. Please follow the "Create 1st Tutor Account" steps to create a 2nd tutor account for later demonstration purpose. 
+![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%2010.03.23%20PM.png)
+![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%2010.03.55%20PM.png)
+![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%2010.04.08%20PM.png)
 
 
 

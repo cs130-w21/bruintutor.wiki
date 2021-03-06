@@ -3,7 +3,13 @@
 * Please force refresh the browser tab for a new search in the search page
 * Please log out the current account before moving to the next procedure
 * It is recommended that to open a guest browser tab for the following navigation.
-* It is recommended not to log in to both as tutor and user for the following navigation. 
+* It is recommended not to log in to both as tutor and user for the following navigation.
+
+** Users in this demo: **
+* Student 1: sumyi 
+* Student 2: Ada 
+* Tutor 1: sammy 
+* Tutor 2: Mary Bruin
 
 ** Procedure 1: Create the 1st Student User Account:**
 1. Please type “http://localhost:8080/auth”, you will be redirected to the Sign In Page.

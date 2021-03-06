@@ -57,6 +57,23 @@ Reminder: For Demonstration purpose, please create two students and two tutor ac
 ![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%2010.03.55%20PM.png)
 ![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%2010.04.08%20PM.png)
 
+**As Student users, Search for Tutor**
+1. Please log in to 1st Student account with the registered email and password. Please click the left upper corner “BruinTutor” header to proceed to the search page
+2. You could search by name, classes, availability. Please force refresh the tab when you want to clear a search category
+3. If Student 1 search by name:
+4. If Student 1 search by classes:
+5. If Student 1 search by availability:
+
+**As Student users, Message Tutors**
+
+**As Tutor users, respond to student messages**
+
+**Tutor can have more than one student tutor request to respond**
+
+**Students can only have one tutor**
+
+
+
 
 
 

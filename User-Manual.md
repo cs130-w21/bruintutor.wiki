@@ -1,5 +1,5 @@
 New User Navigation Steps
-Please type “http://localhost:8080/auth”, you will be redirected to the Sign In Page.
+1. Please type “http://localhost:8080/auth”, you will be redirected to the Sign In Page.
 
 
 

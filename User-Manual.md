@@ -2,7 +2,7 @@ New User Navigation Steps:
 
 Reminder: For Demonstration purpose, please create two students and two tutor accounts at BruinTutor.
 
-Create the 1st Student User Account:
+**Create the 1st Student User Account:**
 1. Please type “http://localhost:8080/auth”, you will be redirected to the Sign In Page.
 ![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%209.12.22%20PM.png)
 2. Please click the “Create Account” button in the Sign In page to create a 1st Student account with your own personal information
@@ -24,7 +24,7 @@ Create the 1st Student User Account:
 ![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%209.32.02%20PM.png)
 ![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%209.32.13%20PM.png)
 
-Forgot Password and Recovery of 1st Student User Account:
+**Forgot Password and Recovery of 1st Student User Account:**
 1. Please click the "Logout" button on the upper right corner to proceed to the forgot password process.
 2. After logout, you will see the landing page. Please click Sign In again. 
 3. Please click the “Logout” button again to proceed to the forgot password procedure as a student user. Please click the forgot password tab and enter your registered email and click the “Send” button. A message will remind you to check your email to proceed to the next step. Please check your spam mail box for the reset password email. 
@@ -39,6 +39,10 @@ Forgot Password and Recovery of 1st Student User Account:
 5. Please log into the Tutor 1 account with your new password. After success login, you will see all your previously visited tutor 1 profile page as follows. Please click the logout button to proceed to the next step. 
 ![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%209.43.37%20PM.png)
 ![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%209.43.43%20PM.png)
+
+**Create the 1st Tutor Account:**
+1. Please repeat the steps for Create the 1st Student Account. But, please select tutor toggle this time to register as tutor. 
+
 
 
 

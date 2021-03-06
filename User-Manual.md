@@ -99,10 +99,16 @@ Reminder: For Demonstration purpose, please create two students and two tutor ac
 ![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%2010.43.49%20PM.png)
 5. In this example, Tutor 1 will reject Student 2 tutor requests by clicking the no tab. After clicking no tab, Tutor 1 will be redirected to student 2 profile to leave a message. 
 ![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%2010.44.41%20PM.png)
-
+6. Please log out from the Tutor 1 account. 
 
 
 **As Student 1 user, check for response from Tutor 1**
+1. Please log in as Student 1 account to check for response from Tutor 1. 
+2. After success login, as Student 1, you will see a notification bar on the right with the reply message from Tutor 1 about your request for a tutor sessions
+![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%2010.52.20%20PM.png)
+3. After you click the message sent from Tutor 1 in the notification tab, you will be redirected to Tutor 1’s profile if you have further to leave for Tutor 1. 
+![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%2010.52.55%20PM.png)
+4. Please log out from Student 1 account to proceed to the next step. 
 
 **As Student 2 user, check for response from Tutor 1**
 

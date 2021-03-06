@@ -135,8 +135,10 @@ Reminder: For Demonstration purpose, please create two students and two tutor ac
 ![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%2011.11.05%20PM.png)
 5. Please log out from Student 2 Account. 
 
-**As Tutor 2 user, accept Student 2 request and message back**
+**As Tutor 2 user, accept Student 2 request and send message back**
 1. 
+
+**As Student 2 user, check back Tutor 2 responds**
 
 
 

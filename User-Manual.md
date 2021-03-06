@@ -87,11 +87,19 @@ Reminder: For Demonstration purpose, please create two students and two tutor ac
 2. For demonstration purpose, 2nd Student will message the 1st Tutor. 
 3. Please repeat similar messaging steps above for 2nd student users to message 1st Tutor. 
 ![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%2010.35.09%20PM.png)
+4. Please log out from Student 2 account, once finish sending message to Tutor 1.
 
-**As Tutor users, respond to student 1 and 2 messages**
+**As Tutor 1 user, respond to student 1 and 2 messages**
+1. Please log into Tutor 1 account, and respond to student 1 and student 2 messages.
+2. For demonstration purpose, Tutor 1 will accept student 1 request; Tutor 1 will reject student 2 request. 
+3. 
 
 
-**Students can only have one tutor**
+**As Student 1 user, check for response from Tutor 1**
+
+**As Student 2 user, check for response from Tutor 1**
+
+**As Student 2 user, send another request to Tutor 2**
 
 
 

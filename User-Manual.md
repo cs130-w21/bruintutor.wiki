@@ -20,6 +20,8 @@ Create the 1st Student User Account:
 ![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%209.26.56%20PM.png)
 ![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%209.27.05%20PM.png)
 ![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%209.27.10%20PM.png)
+7. If you want to upload a profile picture, please click the dark circle above your name in the profile page, it will pop up an upload screen to ask for the upload picture.  
+
 
 
 

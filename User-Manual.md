@@ -69,11 +69,27 @@ Reminder: For Demonstration purpose, please create two students and two tutor ac
 5. If Student 1 search Tutor by availability:
 ![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%2010.21.20%20PM.png)
 
-**As Student users, Message Tutors**
+**As 1st Student user, Message Tutor 1**
+1. Please log in back to your 1st Student account. As 1st Student, you could click on a tutor profile and message the selected tutor.
+2. For demonstration purpose, 1st Student will message the 1st Tutor. 
+3. As Student 1, I am interested to send the Tutor 1 a request for a tutor. To initiate the request, please click the Tutor1 Profile in the search result and proceed to the Tutor 1 profile. 
+![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%2010.27.28%20PM.png)
+4. You will see the profile of Tutor 1 as follows.Please navigate to the message box on the bottom left to start sending messages to Tutor 1 as Student 1. Please type in the message in the text box and hit the send button as follows. 
+5. Please log out from Student 1 account to proceed to the next step
+![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%2010.28.03%20PM.png)
 
-**As Tutor users, respond to student messages**
+**As 2nd Student user, Message Tutor 1**
+1. Please log int back to your 2nd Student account. As 2nd student, you could click on a tutor profile and message the selected tutor.
+![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%2010.34.11%20PM.png)
+![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%2010.34.18%20PM.png)
+![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%2010.34.26%20PM.png)
+![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%2010.34.40%20PM.png)
+2. For demonstration purpose, 2nd Student will message the 1st Tutor. 
+3. Please repeat similar messaging steps above for 2nd student users to message 1st Tutor. 
+![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%2010.35.09%20PM.png)
 
-**Tutor can have more than one student tutor request to respond**
+**As Tutor users, respond to student 1 and 2 messages**
+
 
 **Students can only have one tutor**
 

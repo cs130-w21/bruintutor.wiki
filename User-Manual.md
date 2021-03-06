@@ -15,7 +15,7 @@
 1. After cloning the project repository from https://github.com/cs130-w21/bruintutor, navigate into the project folder 
 Please run the following two commands to set up the docker to run the application. 
 2. Run “docker-compose build” and wait until seeing the following successful message before proceed to the next step
-![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%2011.52.50%20PM.png)
+![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%2011.54.22%20PM.png)
 3. Run “docker-compose up” and wait until seeing the following successful message before proceed to the next step 
 ![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%2011.52.57%20PM.png)
 

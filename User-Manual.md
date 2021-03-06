@@ -136,9 +136,18 @@ Reminder: For Demonstration purpose, please create two students and two tutor ac
 5. Please log out from Student 2 Account. 
 
 **As Tutor 2 user, accept Student 2 request and send message back**
-1. 
+1. Please log in as Tutor 2 user and you will see Student 2 message in the notification bar.
+![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%2011.15.39%20PM.png)
+2. For demonstration purpose, Tutor 2 will click yes to accept Student 2 request 
+![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%2011.15.47%20PM.png)
+3. As Tutor 2, you could leave a message for Student 2 after accepting Student 2 request for tutor session. 
+![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%2011.16.19%20PM.png)
+4. Please log out from Tutor 2 account. 
 
 **As Student 2 user, check back Tutor 2 responds**
+1. Please log in as Student 2 account, you will see the rely message from Tutor 2 in the notification bar.
+
+2. As Student 2 user, you can retrieve your past conversation with Tutor 2 by click the "Chat" button on the top right corner.
 
 
 

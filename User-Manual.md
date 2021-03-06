@@ -116,8 +116,11 @@ Reminder: For Demonstration purpose, please create two students and two tutor ac
 ![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%2010.56.14%20PM.png)
 3. After you click the message sent from Tutor 1 in the notification tab, you will be redirected to Tutor 1’s profile if you have further to leave for Tutor 1. 
 ![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%2010.56.35%20PM.png)
-4. Please log out from Student 1 account to proceed to the next step. 
+4. Please log out from Student 2 account to proceed to the next step. 
 
+**As Tutor 1 user, check for further message sent from students**
+1. Please log back into Tutor 1 account to check for more messages sent from Student 1 or Student 2 from the notification tab.
+![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%2011.01.28%20PM.png)
 
 
 

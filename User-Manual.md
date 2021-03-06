@@ -29,40 +29,40 @@
 8. Please log out from student 1 account by clicking the "Logout" button on top right corner.
 
 ** Procedure 2: Forgot Password and Recovery of 1st Student User Account:**
-1. Please click the "Logout" button on the upper right corner to proceed to the forgot password process.
-2. After logout, you will see the landing page. Please click Sign In again. 
-3. Please click the “Logout” button again to proceed to the forgot password procedure as a student user. Please click the forgot password tab and enter your registered email and click the “Send” button. A message will remind you to check your email to proceed to the next step. Please check your spam mail box for the reset password email. 
+1. After logout, you will see the landing page. Please click Sign In again. 
+2. Please click the “Logout” button again to proceed to the forgot password procedure as a student user. Please click the forgot password tab and enter your registered email and click the “Send” button. A message will remind you to check your email to proceed to the next step. Please check your spam mail box for the reset password email. 
 ![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%209.37.18%20PM.png)
 ![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%209.37.23%20PM.png)
 ![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%209.37.48%20PM.png)
 ![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%209.37.55%20PM.png)
-4. Please open your email and paste the link into the browser to see the reset password page. Please enter your new password twice and click the change button. 
+3. Please open your email and paste the link into the browser to see the reset password page. Please enter your new password twice and click the change button. 
 ![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%209.38.32%20PM.png)
 ![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%209.43.08%20PM.png)
 ![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%209.43.15%20PM.png)
-5. Please log into the Tutor 1 account with your new password. After success login, you will see all your previously visited tutor 1 profile page as follows. Please click the logout button to proceed to the next step. 
+4. Please log into the Tutor 1 account with your new password. After success login, you will see all your previously visited tutor 1 profile page as follows.
 ![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%209.43.37%20PM.png)
 ![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%209.43.43%20PM.png)
-6. Please log out from student 1 account by clicking the "Logout" button on top right corner.
+5. Please log out from student 1 account by clicking the "Logout" button on top right corner.
 
 ** Procedure 3: Create the 1st Tutor Account:**
-1. Please repeat the steps for Create the 1st Student Account. But, please select tutor toggle this time to register as tutor. 
+1. Please repeat/refer to the steps for create student account to create a tutor account. But, please select tutor toggle this time to register as tutor. 
 2. As a tutor, you can edit your profile again by clicking the "Edit Profile" under the name (following the same steps as edit profile as student users).
 ![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%209.51.20%20PM.png)
 3. As a tutor you can also edit your Schedule by clicking the "Edit" button in the Schedule (following the same steps as edit schedule as student users). 
 ![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%209.51.28%20PM.png)
 ![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%209.51.46%20PM.png)
-4. Please log out from student 1 account by clicking the "Logout" button on top right corner.
+4. Please log out from tutor 1 account by clicking the "Logout" button on top right corner.
 
-** Procedure 4: Create the 2nd Student and Tutor Account:**
-1. Please follow the "Create 1st Student Account" steps to create a 2nd student account for later demonstration purpose.
+** Procedure 4: Create the 2nd Student and 2nd Tutor Account:**
+1. Please follow the "Create 1st Student Account" steps to create a 2nd Student Account for later demonstration purpose.
 ![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%2010.01.28%20PM.png)
 ![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%2010.01.50%20PM.png)
-2. Please follow the "Create 1st Tutor Account" steps to create a 2nd tutor account for later demonstration purpose. 
+2. Please log out from Student 2 account by clicking the "Logout" button on top right corner.
+3. Please follow the "Create 1st Tutor Account" steps to create a 2nd Tutor Account for later demonstration purpose. 
 ![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%2010.03.23%20PM.png)
 ![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%2010.03.55%20PM.png)
 ![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%2010.04.08%20PM.png)
-3. Please log out from student 2 account by clicking the "Logout" button on top right corner.
+4. Please log out from Tutor 2 account by clicking the "Logout" button on top right corner.
 
 ** Procedure 5: As Student users, Search for Tutor**
 1. Please log in to 1st Student account with the registered email and password. Please click the left upper corner “BruinTutor” header to proceed to the search page
@@ -75,28 +75,27 @@
 ![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%2010.18.53%20PM.png)
 5. If Student 1 search Tutor by availability:
 ![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%2010.21.20%20PM.png)
-6. Please log out from student 1 account by clicking the "Logout" button on top right corner.
 
 ** Procedure 6: As 1st Student user, Message Tutor 1**
-1. Please log in back to your 1st Student account. As 1st Student, you could click on a tutor profile and message the selected tutor.
-2. For demonstration purpose, 1st Student will message the 1st Tutor. 
-3. As Student 1, I am interested to send the Tutor 1 a request for a tutor. To initiate the request, please click the Tutor1 Profile in the search result and proceed to the Tutor 1 profile. 
+1. As 1st Student, you could click on a tutor profile and message the selected tutor.
+2. For demonstration purpose, Student 1 will message the Tutor 1. 
+3. As Student 1, I am interested to send the Tutor 1 a request for a tutor. To initiate the request, please click the Tutor 1 Profile in the search result and proceed to the Tutor 1 profile. 
 ![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%2010.27.28%20PM.png)
 4. You will see the profile of Tutor 1 as follows.Please navigate to the message box on the bottom left to start sending messages to Tutor 1 as Student 1. Please type in the message in the text box and hit the send button as follows. 
 5. Please log out from Student 1 account to proceed to the next step
 ![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%2010.28.03%20PM.png)
 6. Please log out from student 1 account by clicking the "Logout" button on top right corner.
 
-**Procedure 7: As 2nd Student user, Message Tutor 1**
-1. Please log int back to your 2nd Student account. As 2nd student, you could click on a tutor profile and message the selected tutor.
+**Procedure 7: As Student 2 user, Message Tutor 1**
+1. Please log into to your Student 2 account. As Student 2, you could click on a tutor profile and message the selected tutor.
 ![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%2010.34.11%20PM.png)
 ![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%2010.34.18%20PM.png)
 ![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%2010.34.26%20PM.png)
 ![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%2010.34.40%20PM.png)
-2. For demonstration purpose, 2nd Student will message the 1st Tutor. 
-3. Please repeat similar messaging steps above for 2nd student users to message 1st Tutor. 
+2. For demonstration purpose, Student 2 will message the Tutor 1. 
+3. Please repeat similar messaging steps above for student 2 user to message Tutor 1. 
 ![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%2010.35.09%20PM.png)
-4. Please log out from Student 2 account, once finish sending message to Tutor 1.
+4. Please log out from Student 2 account.
 
 ** Procedure 8: As Tutor 1 user, respond to student 1 and 2 messages**
 1. Please log into Tutor 1 account, and respond to student 1 and student 2 messages.
@@ -109,7 +108,6 @@
 5. In this example, Tutor 1 will reject Student 2 tutor requests by clicking the no tab. After clicking no tab, Tutor 1 will be redirected to student 2 profile to leave a message. 
 ![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%2010.44.41%20PM.png)
 6. Please log out from the Tutor 1 account. 
-
 
 ** Procedure 9: As Student 1 user, check for response from Tutor 1**
 1. Please log in as Student 1 account to check for response from Tutor 1. 

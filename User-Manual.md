@@ -54,7 +54,7 @@
 ![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%209.51.46%20PM.png)
 4. Please log out from student 1 account by clicking the "Logout" button on top right corner.
 
-**Create the 2nd Student and Tutor Account:**
+** Procedure 4: Create the 2nd Student and Tutor Account:**
 1. Please follow the "Create 1st Student Account" steps to create a 2nd student account for later demonstration purpose.
 ![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%2010.01.28%20PM.png)
 ![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%2010.01.50%20PM.png)
@@ -64,7 +64,7 @@
 ![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%2010.04.08%20PM.png)
 3. Please log out from student 2 account by clicking the "Logout" button on top right corner.
 
-**As Student users, Search for Tutor**
+** Procedure 5: As Student users, Search for Tutor**
 1. Please log in to 1st Student account with the registered email and password. Please click the left upper corner “BruinTutor” header to proceed to the search page
 ![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%2010.15.40%20PM.png)
 ![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%2010.15.49%20PM.png)
@@ -77,7 +77,7 @@
 ![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%2010.21.20%20PM.png)
 6. Please log out from student 1 account by clicking the "Logout" button on top right corner.
 
-**As 1st Student user, Message Tutor 1**
+** Procedure 6: As 1st Student user, Message Tutor 1**
 1. Please log in back to your 1st Student account. As 1st Student, you could click on a tutor profile and message the selected tutor.
 2. For demonstration purpose, 1st Student will message the 1st Tutor. 
 3. As Student 1, I am interested to send the Tutor 1 a request for a tutor. To initiate the request, please click the Tutor1 Profile in the search result and proceed to the Tutor 1 profile. 
@@ -87,7 +87,7 @@
 ![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%2010.28.03%20PM.png)
 6. Please log out from student 1 account by clicking the "Logout" button on top right corner.
 
-**As 2nd Student user, Message Tutor 1**
+**Procedure 7: As 2nd Student user, Message Tutor 1**
 1. Please log int back to your 2nd Student account. As 2nd student, you could click on a tutor profile and message the selected tutor.
 ![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%2010.34.11%20PM.png)
 ![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%2010.34.18%20PM.png)
@@ -98,7 +98,7 @@
 ![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%2010.35.09%20PM.png)
 4. Please log out from Student 2 account, once finish sending message to Tutor 1.
 
-**As Tutor 1 user, respond to student 1 and 2 messages**
+** Procedure 8: As Tutor 1 user, respond to student 1 and 2 messages**
 1. Please log into Tutor 1 account, and respond to student 1 and student 2 messages.
 2. After login to your tutor 1 profile page, you will see a red dot on your top right corner of the bell which notify Tutor 1 there is pending student request for tutor session.
 ![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%2010.42.41%20PM.png)
@@ -111,7 +111,7 @@
 6. Please log out from the Tutor 1 account. 
 
 
-**As Student 1 user, check for response from Tutor 1**
+** Procedure 9: As Student 1 user, check for response from Tutor 1**
 1. Please log in as Student 1 account to check for response from Tutor 1. 
 2. After success login, as Student 1, you will see a notification bar on the right with the reply message from Tutor 1 about your request for a tutor sessions
 ![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%2010.52.20%20PM.png)
@@ -119,7 +119,7 @@
 ![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%2010.52.55%20PM.png)
 4. Please log out from Student 1 account to proceed to the next step. 
 
-**As Student 2 user, check for response from Tutor 1**
+** Procedure 10: As Student 2 user, check for response from Tutor 1**
 1. Please log in as Student 2 account to check for response from Tutor 1. 
 2. After success login, as Student 2, you will see a notification bar on the right with the reply message from Tutor 1 about your request for a tutor sessions
 ![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%2010.56.14%20PM.png)
@@ -127,14 +127,14 @@
 ![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%2010.56.35%20PM.png)
 4. Please log out from Student 2 account to proceed to the next step. 
 
-**As Tutor 1 user, check for further message sent from students**
+** Procedure 11: As Tutor 1 user, check for further message sent from students**
 1. Please log back into Tutor 1 account to check for more messages sent from Student 1 or Student 2 from the notification tab.
 ![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%2011.01.28%20PM.png)
 2. As Tutor 1 user, you can retrieve your past conversation with your Accepted Student 1 by click the "Chat" button on the top right corner. 
 ![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%2011.03.34%20PM.png)
 3. Please log out from Tutor 1 account by clicking the "Logout" button on top right corner.
 
-**As Student 2 user, send another request to Tutor 2**
+** Procedure 12: As Student 2 user, send another request to Tutor 2**
 1. For demonstration purpose: Since Student 2 is rejected by Tutor 1. Student 2 try to send a tutor request to Tutor 2.
 2. Please log into student 2 account to proceed.
 ![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%2011.10.25%20PM.png)
@@ -145,7 +145,7 @@
 ![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%2011.11.05%20PM.png)
 5. Please log out from Student 2 Account. 
 
-**As Tutor 2 user, accept Student 2 request and send message back**
+** Procedure 13: As Tutor 2 user, accept Student 2 request and send message back**
 1. Please log in as Tutor 2 user and you will see Student 2 message in the notification bar.
 ![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%2011.15.39%20PM.png)
 2. For demonstration purpose, Tutor 2 will click yes to accept Student 2 request 
@@ -154,7 +154,7 @@
 ![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%2011.16.19%20PM.png)
 4. Please log out from Tutor 2 account. 
 
-**As Student 2 user, check back Tutor 2 responds**
+** Procedure 14: As Student 2 user, check back Tutor 2 responds**
 1. Please log in as Student 2 account, you will see the rely message from Tutor 2 in the notification bar.
 ![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%2011.23.35%20PM.png)
 2. As Student 2 user, you can retrieve your past conversation with Tutor 2 by click the "Chat" button on the top right corner.

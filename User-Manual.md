@@ -14,7 +14,8 @@ Create the 1st Student User Account:
 5. You can click the "Edit Profile" Button to edit your personal information again. After clicking "Edit Profile", you will be redirect to the Edit Profile Page to edit any information you want (ex. Adding extra classes). Please click "Save Changes" after you update your information. The changes are reflected on the new profile page. 
 ![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%209.21.38%20PM.png)
 ![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%209.21.46%20PM.png)
-6. You can edit your schedule by clicking the "Edit Button" in the Schedule Box.
+6. You can edit your schedule by clicking the "Edit Button" in the Schedule Box. After clicking the “Edit” button, the Schedule will turn into a darker color which means ready for edit. Please click the desired slots and slots will turn green as follows. Please click the save button after edit is finished on the schedule. After clicking the “Save” button, the schedule will turn into light grey for a success save on the schedule. If you want to remove a selected slot in the schedule, please click on the “Edit” button to be in darker calendar mode, then right click the slot you want to remove, and then click the “Save” button again.  
+
 
 
 

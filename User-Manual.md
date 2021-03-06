@@ -92,12 +92,13 @@ Reminder: For Demonstration purpose, please create two students and two tutor ac
 **As Tutor 1 user, respond to student 1 and 2 messages**
 1. Please log into Tutor 1 account, and respond to student 1 and student 2 messages.
 2. After login to your tutor 1 profile page, you will see a red dot on your top right corner of the bell which notify Tutor 1 there is pending student request for tutor session.
-
+![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%2010.42.41%20PM.png)
 3. Please click the bell logo to proceed to the next step. You will see the student 1 & 2 message. As tutor, you could accept/reject any student request (For demonstration purpose, Tutor 1 will accept student 1 request; Tutor 1 will reject student 2 request). 
-
+![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%2010.42.53%20PM.png)
 4. In this example, Tutor 1 will accept Student 1 tutor requests by clicking the yes tab. After clicking yes tab, Tutor 1 will be redirected to student 1 profile to leave a message. 
-
+![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%2010.43.49%20PM.png)
 5. In this example, Tutor 1 will reject Student 2 tutor requests by clicking the no tab. After clicking no tab, Tutor 1 will be redirected to student 2 profile to leave a message. 
+![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%2010.44.41%20PM.png)
 
 
 

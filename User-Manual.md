@@ -15,6 +15,12 @@ Create the 1st Student User Account:
 ![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%209.21.38%20PM.png)
 ![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%209.21.46%20PM.png)
 6. You can edit your schedule by clicking the "Edit Button" in the Schedule Box. After clicking the “Edit” button, the Schedule will turn into a darker color which means ready for edit. Please click the desired slots and slots will turn green as follows. Please click the save button after edit is finished on the schedule. After clicking the “Save” button, the schedule will turn into light grey for a success save on the schedule. If you want to remove a selected slot in the schedule, please click on the “Edit” button to be in darker calendar mode, then right click the slot you want to remove, and then click the “Save” button again.  
+![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%209.26.34%20PM.png)
+![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%209.26.48%20PM.png)
+![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%209.26.56%20PM.png)
+![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%209.27.05%20PM.png)
+![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%209.27.10%20PM.png)
+
 
 
 

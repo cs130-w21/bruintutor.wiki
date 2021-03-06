@@ -28,7 +28,14 @@ Forgot Password and Recovery of 1st Student User Account:
 1. Please click the "Logout" button on the upper right corner to proceed to the forgot password process.
 2. After logout, you will see the landing page. Please click Sign In again. 
 3. Please click the “Logout” button again to proceed to the forgot password procedure as a student user. Please click the forgot password tab and enter your registered email and click the “Send” button. A message will remind you to check your email to proceed to the next step. Please check your spam mail box for the reset password email. 
+![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%209.37.18%20PM.png)
+![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%209.37.23%20PM.png)
+![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%209.37.48%20PM.png)
+![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%209.37.55%20PM.png)
 4. Please open your email and paste the link into the browser to see the reset password page. Please enter your new password twice and click the change button. 
+![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%209.38.32%20PM.png)
+
+
 
 
 

@@ -11,8 +11,16 @@
 * Tutor 1: sammy 
 * Tutor 2: Mary Bruin
 
+**Install/Deploy the Application (Locally)**
+1. After cloning the project repository from https://github.com/cs130-w21/bruintutor, navigate into the project folder 
+Please run the following two commands to set up the docker to run the application. 
+2. Run “docker-compose build” and wait until seeing the following successful message before proceed to the next step
+
+3. Run “docker-compose up” and wait until seeing the following successful message before proceed to the next step 
+
+
 ** Procedure 1: Create the 1st Student User Account:**
-1. Please type “http://localhost:8080/auth”, you will be redirected to the Sign In Page.
+1. Please type “http://localhost:8080/auth” in a new guest browser tab, you will be redirected to the Sign In Page.
 ![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%209.12.22%20PM.png)
 2. Please click the “Create Account” button in the Sign In page to create a 1st Student account with your own personal information
 ![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%209.13.30%20PM.png)

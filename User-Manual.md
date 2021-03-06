@@ -111,6 +111,15 @@ Reminder: For Demonstration purpose, please create two students and two tutor ac
 4. Please log out from Student 1 account to proceed to the next step. 
 
 **As Student 2 user, check for response from Tutor 1**
+1. Please log in as Student 2 account to check for response from Tutor 1. 
+2. After success login, as Student 2, you will see a notification bar on the right with the reply message from Tutor 1 about your request for a tutor sessions
+![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%2010.56.14%20PM.png)
+3. After you click the message sent from Tutor 1 in the notification tab, you will be redirected to Tutor 1’s profile if you have further to leave for Tutor 1. 
+![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%2010.56.35%20PM.png)
+4. Please log out from Student 1 account to proceed to the next step. 
+
+
+
 
 **As Student 2 user, send another request to Tutor 2**
 

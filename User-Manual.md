@@ -146,8 +146,9 @@ Reminder: For Demonstration purpose, please create two students and two tutor ac
 
 **As Student 2 user, check back Tutor 2 responds**
 1. Please log in as Student 2 account, you will see the rely message from Tutor 2 in the notification bar.
-
+![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%2011.23.35%20PM.png)
 2. As Student 2 user, you can retrieve your past conversation with Tutor 2 by click the "Chat" button on the top right corner.
+![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%2011.23.44%20PM.png)
 
 
 

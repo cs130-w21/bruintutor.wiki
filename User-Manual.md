@@ -42,6 +42,13 @@ Reminder: For Demonstration purpose, please create two students and two tutor ac
 
 **Create the 1st Tutor Account:**
 1. Please repeat the steps for Create the 1st Student Account. But, please select tutor toggle this time to register as tutor. 
+2. As a tutor, you can edit your profile again by clicking the "Edit Profile" under the name (following the same steps as edit profile as student users).
+![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%209.51.20%20PM.png)
+3. As a tutor you can also edit your Schedule by clicking the "Edit" button in the Schedule (following the same steps as edit schedule as student users). 
+![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%209.51.28%20PM.png)
+![](https://github.com/sammyli0106/CS_130_Photo_Repo/blob/main/Screen%20Shot%202021-03-05%20at%209.51.46%20PM.png)
+
+
 
 
 

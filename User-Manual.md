@@ -4,6 +4,7 @@
 * Please log out the current account before moving to the next procedure
 * It is recommended that to open a guest browser tab for the following navigation.
 * It is recommended not to log in to both as tutor and user for the following navigation.
+* Please press Ctrl-C in the terminal when you want to quit using our application BruinTutor.
 
 ** Users in this demo: **
 * Student 1: sumyi 

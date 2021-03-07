@@ -12,7 +12,8 @@
 * Tutor 2: Mary Bruin
 
 **Install/Deploy the Application (Locally)**
-1. Please download and install docker to your computer if you do not have docker installed. 
+1. Please download and install docker to your computer if you do not have docker installed already.
+(Download link: https://docs.docker.com/get-docker/) 
 2. After cloning the project repository from https://github.com/cs130-w21/bruintutor, navigate into the project folder 
 Please run the following two commands to set up the docker to run the application. 
 3. Run “docker-compose build” and wait until seeing the following successful message before proceed to the next step
